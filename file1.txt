@@ -5,3 +5,11 @@ step 3: Create local git repo --> using the following command
     
 step 4: add the changes to staging area -> using the below command
        git add file name
+       git status --> check the status of the file 
+       now the file is in staging area
+step 5: we need to commit the file from staging to local git repo\
+      git commit -m "write message here"
+      note --> still in local repo --> not pushed to remote repo yet
+...> we can see the log --> history about our commit
+      git log
+      =======================Local Machine ==================
