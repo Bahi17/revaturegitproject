@@ -1,0 +1,1 @@
+.gitignore file is allow us to keep confidential file untracked and not to commit
